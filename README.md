@@ -74,23 +74,47 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+Usei o DIO Agent no Claude Code, pelo aplicativo do Claude no Windows. Abri a pasta do projeto, enviei o prompt de apresentação e ele respondeu como DIO Agent, listando como pode ajudar nos meus estudos.
+
+![DIO Agent se apresentando](prints/1-configure.png)
 
 ### Estudar
 
-_Cole o print da explicação._
+Pedi a explicação de dois conceitos: skill e harness. O agente comparou com uma cozinha: o modelo de IA é o cozinheiro, o harness é a cozinha e a skill é a receita.
+
+![Explicação de skill e harness](prints/2-estudar.png)
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+Usei o exemplo do desafio: somar os números de 1 até N, com um código que imprimia só o último número. O agente não entregou a resposta. Ele mostrou que o `=` substitui o valor da variável e propôs um teste no papel com N = 3.
+
+![Dica do agente para o desafio da soma](prints/3-praticar-dica.png)
+
+A partir da dica, cheguei ao `soma += i`.
+
+![Momento em que destravei o desafio](prints/3-praticar-destravou.png)
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+Pedi um plano para o Bootcamp Santander 2026 - AI Java Back-end, com 2 horas por dia, de segunda a sexta. O agente montou um cronograma de 8 semanas com os módulos da trilha, marcos de progresso e pontos de atenção.
+
+![Cronograma de 8 semanas](prints/4-planejar-cronograma.png)
+
+Depois, detalhou a primeira semana dia a dia.
+
+![Detalhe da semana 1](prints/4-planejar-semana-1.png)
+
+### Bônus: meu próximo passo
+
+Contei que quero construir um aplicativo para uma clínica de fisioterapia e Pilates. O agente recomendou a Formação Desenvolvimento de SaaS com IA e Claude Code e explicou os motivos.
+
+![Caminho recomendado na Carreira AI Builder](prints/5-bonus-caminho.png)
+
+Também pedi uma versão visual das minhas possibilidades.
+
+![Mapa da Carreira AI Builder](prints/5-bonus-mapa.png)
 
 ### Como foi para você
 
