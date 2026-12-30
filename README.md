@@ -118,4 +118,8 @@ Também pedi uma versão visual das minhas possibilidades.
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi minha primeira experiência utilizando o DIO Agent. O que mais me chamou a atenção foi conhecer o potencial dessa ferramenta e a quantidade de recursos que ela pode oferecer para facilitar meus estudos, esclarecer dúvidas e orientar meu desenvolvimento profissional.
+
+Achei um pouco difícil ou estranho no início entender como funcionam as skills e o harness, mas, durante a prática, consegui compreender melhor como esses recursos trabalham em conjunto.
+
+Nos meus estudos, pretendo utilizar o agente para organizar minha rotina de aprendizado, aprofundar meus conhecimentos em programação, praticar desafios de código e desenvolver projetos reais com o auxílio da inteligência artificial. Também pretendo utilizá-lo para orientar minha evolução na carreira AI Builder e transformar minhas ideias em soluções funcionais.
